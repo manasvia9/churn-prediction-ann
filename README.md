@@ -114,7 +114,8 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-Then open http://127.0.0.1:8000/ for the form or http://127.0.0.1:8000/docs for the API docs.
+Once the server is running, open `http://127.0.0.1:8000/` in your browser for the form, or `http://127.0.0.1:8000/docs` for the API docs. These addresses work only on your own computer while the server is running.
+*Screenshot of the app running locally (see "Run it locally" below).*
 
 `scikit-learn` is pinned to 1.6.1 because `scaler.pkl` was saved with that version.
 
